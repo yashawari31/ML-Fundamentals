@@ -10,5 +10,14 @@ df=pd.DataFrame(data)
 print(df.head(5))
 
 #line plot
-plt.plot(df["Age"])
+plt.plot(df["Age"],color="yellow",marker="x",linestyle="-",linewidth="5")
+
+plt.show()
+
+#histogram-tells frequency of data distribution
+plt.hist(df["Age"],bins=6,color="red")
+plt.show()
+
+#boxplot
+plt.boxplot(df["Age"])
 plt.show()
