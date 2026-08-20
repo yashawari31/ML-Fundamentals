@@ -9,6 +9,7 @@ This repository documents my journey of learning the fundamentals required for M
 - NumPy
 - Pandas
 - Matplotlib
+- Seaborn 
 - Scikit-learn
 - Data Preprocessing
 - Machine Learning Basics
